@@ -1,29 +1,22 @@
-# Copilot Instructions
+# Project Description
 
-## Project Overview
-This is a simple static website project for a coffee shop called "Brew & Bean" that helps customers browse the menu and learn about the shop.
-
-## Technology Stack
-- HTML5 for structure
-- CSS3 for styling
-- Vanilla JavaScript for interactivity
-- No build tools or frameworks
-
-## Coding Standards
-- Use semantic HTML elements (header, nav, main, section, footer)
-- Use CSS custom properties for colors and spacing
-- Follow mobile-first responsive design
-- Use descriptive variable names in camelCase
-- Add comments for complex logic
+This project is an educational website for sharing homework assignments and coding exercises with students. Students can browse, view, and download assignments directly from the portal.
 
 ## Project Structure
-- index.html - Main page with menu and shop info
-- styles.css - All styling (to be created)
-- script.js - Interactive features (to be created)
-- assets/ - Images and media files
 
-## Guidelines for Copilot
-- When suggesting code, prioritize accessibility (ARIA labels, alt text, keyboard navigation)
-- Suggest responsive design patterns
-- Keep code simple and readable for beginners
-- When creating new files, follow the existing naming conventions
+- [`assignments/`](../assignments/) Each homework assignment is stored in its own subfolder with a consistent structure.
+- [`templates/`](../templates/) Reusable templates for new content
+- [`assets/`](../assets/) Contains the website assets including CSS, JavaScript, images, and configuration files
+- [`index.html`](../index.html) The main website page that serves as a static portal for browsing and viewing assignments. Content is configurable via [`config.json`](../config.json) file to dynamically generate assignment lists and details.
+
+## Project Guidelines
+
+- Maintain consistent styling across all pages
+- Keep file and folder names descriptive and organized
+
+## Educational Standards
+
+When generating content for this project:
+
+- **Learning-focused**: All content should be designed with clear learning objectives and appropriate difficulty levels
+- **Student-friendly**: Use clear, encouraging language that motivates students
