@@ -53,11 +53,18 @@
           "type": "python"
         },
         {
-          "name": "Sample Dataset",
+          "name": "Sample Data",
           "file": "data.csv",
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-with-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Building REST APIs using the FastAPI framework",
+      "path": "assignments/building-rest-apis-with-fastapi",
+      "dueDate": "2026-12-15"
     }
   ]
 }
